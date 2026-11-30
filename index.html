@@ -97,8 +97,14 @@
   </aside>
   <a class="whatsapp" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">◉ WhatsApp us</a>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const WA="2349038992067";
+// Public browser configuration. Database access is protected by Supabase RLS policies.
+const SUPABASE_URL="https://rssxilptmpdhrhxkyfyn.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY="sb_publishable_dgdr3S8vWl6cZzjHleADXQ_D7WN9ZWA";
+const bthSupabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+
 const categories=["All hair","Bone Straight","Body Wave","Deep Wave","Closure","Frontal","Ready-made Wigs","Pixie Cut","Loose Wave","Curly Hair","Water Wave","Other Hair Products"];
 const symbols={"All hair":"✧","Bone Straight":"Ⅱ","Body Wave":"≈","Deep Wave":"≋","Closure":"◇","Frontal":"✦","Ready-made Wigs":"♕","Pixie Cut":"✂","Loose Wave":"∿","Curly Hair":"◎","Water Wave":"〰","Other Hair Products":"✧"};
 const products=[
@@ -117,7 +123,7 @@ const products=[
 let active="All hair";let bag=[];
 function renderCategories(){document.getElementById("categorygrid").innerHTML=categories.slice(1).map(c=>`<a class="category" href="#/category/${encodeURIComponent(c)}"><div class="symbol">${symbols[c]}</div><strong>${c}</strong><small>Explore collection ↗</small></a>`).join("")}
 function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${c===active?"active":""}" onclick="choose('${c}')">${c}</button>`).join("")}
-function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map((p,i)=>`<article class="product"><div class="productphoto"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.name.replace(/'/g,"\\'")}')">Add to enquiry bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">Price on request</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
+function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map((p,i)=>`<article class="product"><div class="productphoto"><img src="${p.image || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.name.replace(/'/g,"\\'")}')">Add to enquiry bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">${p.price!=null ? "₦"+Number(p.price).toLocaleString("en-NG") : "Price on request"}</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
 function choose(c){active=c;renderFilters();renderProducts()}
 function addToBag(name){bag.push(name);document.getElementById("cartcount").textContent=bag.length;renderBag();openCart()}
 function renderBag(){const box=document.getElementById("cartitems");box.innerHTML=bag.length?bag.map((name,i)=>`<div class="cartitem"><span>${i+1}. ${name}</span><button class="navicon" aria-label="Remove ${name}" onclick="removeItem(${i})">×</button></div>`).join(""):'<div class="cart-empty">Your bag is waiting for something beautiful.</div>';const msg=bag.length?"Hello BTH Beauty Hairz, I would like to enquire about these products:\n"+bag.map((x,i)=>(i+1)+". "+x).join("\n")+"\nPlease confirm prices, lengths and availability.": "Hello BTH Beauty Hairz, I would like to make an enquiry.";document.getElementById("cartwhatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
@@ -125,6 +131,39 @@ function removeItem(i){bag.splice(i,1);document.getElementById("cartcount").text
 function openCart(){document.getElementById("cartpanel").classList.add("open");document.getElementById("cartshade").classList.add("open")}
 function closeCart(){document.getElementById("cartpanel").classList.remove("open");document.getElementById("cartshade").classList.remove("open")}
 document.getElementById("search").addEventListener("input",renderProducts);renderCategories();renderFilters();renderProducts();renderBag();
+
+async function loadLiveCatalog(){
+  try{
+    const [{data:cats,error:catError},{data:rows,error:productError}]=await Promise.all([
+      bthSupabase.from("categories").select("id,name,slug").order("id"),
+      bthSupabase.from("products").select("id,name,description,price,length,stock,image_url,is_active,category_id,categories(name,slug)").eq("is_active",true).order("created_at",{ascending:false})
+    ]);
+    if(catError) throw catError;
+    if(productError) throw productError;
+    if(Array.isArray(cats) && cats.length){
+      categories.splice(0,categories.length,"All hair",...cats.map(c=>c.name));
+      cats.forEach(c=>{if(!symbols[c.name]) symbols[c.name]="✧";});
+      renderCategories(); renderFilters();
+    }
+    if(Array.isArray(rows)){
+      products.splice(0,products.length,...rows.map(p=>({
+        id:p.id,
+        name:p.name,
+        category:p.categories?.name || "Other Hair Products",
+        desc:p.description || "",
+        image:p.image_url || "",
+        price:p.price,
+        length:p.length,
+        stock:p.stock
+      })));
+      renderProducts();
+    }
+  }catch(err){
+    console.warn("BTH live catalogue could not be loaded; showing preview catalogue.",err.message||err);
+  }
+}
+
+loadLiveCatalog();
 </script>
 
 <script>
