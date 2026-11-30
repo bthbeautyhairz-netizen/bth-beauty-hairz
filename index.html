@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BTH Beauty Hairz — luxury hair, timeless beauty. Explore premium hair textures, wigs, closures and frontals.">
+  <meta name="theme-color" content="#17130f">
+  <title>BTH Beauty Hairz | Luxury Hair, Timeless Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17130f;--ink2:#211b14;--cream:#f7f1e7;--paper:#fffdf9;--gold:#bd9655;--gold-light:#e1c58e;--muted:#81796d;--line:#e9dfcf;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}
+    .topline{background:var(--ink);color:#e8d9bc;text-align:center;padding:9px 15px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .header{position:sticky;top:0;z-index:30;background:rgba(255,253,249,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(189,150,85,.2)}
+    .nav{max-width:1280px;margin:auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:225px}.mark{width:47px;height:47px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 16px "Playfair Display",serif;letter-spacing:-1px;position:relative}.mark:after{content:"";position:absolute;inset:4px;border:1px solid rgba(189,150,85,.35)}
+    .brandname{font:600 15px "Playfair Display",serif;letter-spacing:1.2px}.brandname span{display:block;font:9px "DM Sans",sans-serif;letter-spacing:2.7px;color:var(--muted);margin-top:4px}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--gold)}
+    .navright{display:flex;align-items:center;gap:16px;font-size:11px}.navicon{border:0;background:none;color:var(--ink);font-size:17px;padding:7px}.cartcount{display:inline-grid;place-items:center;background:var(--gold);color:#fff;width:17px;height:17px;border-radius:50%;font-size:9px;margin-left:3px}.menu{display:none;border:0;background:none;font-size:22px}
+    .hero{background:var(--ink);color:var(--cream);display:grid;grid-template-columns:1.02fr .98fr;min-height:610px;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(225,197,142,.12);border-radius:50%;left:-280px;bottom:-340px}
+    .hero-copy{max-width:650px;padding:95px 40px 90px max(40px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+    .kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:32px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500}h1{font-size:clamp(48px,6.1vw,82px);line-height:1.01;letter-spacing:-1.7px;margin:24px 0 20px}h1 em{color:var(--gold-light);font-weight:500}.hero-copy p{font-size:14px;line-height:1.9;color:#c9bead;max-width:450px;margin:0}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;border:1px solid var(--gold);transition:.25s}.btn-gold{background:var(--gold);color:#1b160f}.btn-gold:hover{background:var(--gold-light);border-color:var(--gold-light);transform:translateY(-2px)}.btn-line{color:var(--cream)}.btn-line:hover{background:#ffffff12}
+    .hero-meta{display:flex;gap:25px;margin-top:48px;color:#b8ad9c;font-size:10px;letter-spacing:1px;text-transform:uppercase}.hero-meta span:before{content:"✧";color:var(--gold);margin-right:8px}
+    .hero-visual{position:relative;min-height:610px;background:linear-gradient(90deg,var(--ink) 0%,transparent 25%),url("https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=90") center 28%/cover}.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,19,15,.42),transparent 45%)}.hero-note{position:absolute;z-index:2;right:9%;bottom:9%;border:1px solid rgba(225,197,142,.8);padding:17px 23px;text-align:center;color:var(--gold-light);font:italic 17px "Playfair Display",serif;line-height:1.45;background:#17130f55;backdrop-filter:blur(5px)}
+    .trustbar{max-width:1280px;margin:auto;padding:22px 26px;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);text-align:center}.trustbar div+div{border-left:1px solid var(--line)}.trustbar strong{display:block;color:var(--gold);font:20px "Playfair Display",serif;margin-bottom:5px}.trustbar span{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#696155}
+    .section{max-width:1280px;margin:auto;padding:88px 26px}.sectionhead{text-align:center;margin:0 auto 40px;max-width:600px}.sectionhead .kicker{justify-content:center}.sectionhead .kicker:after{content:"";width:32px;height:1px;background:var(--gold)}h2{font-size:clamp(34px,4vw,49px);line-height:1.12;margin:13px 0}.sectionhead p{font-size:13px;line-height:1.8;color:var(--muted);margin:10px 0 0}
+    .categorygrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.category{border:1px solid var(--line);background:var(--paper);padding:25px 14px 22px;text-align:center;transition:.25s;min-height:130px}.category:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 30px #3c2d1510}.category .symbol{font:30px "Playfair Display",serif;color:var(--gold);margin-bottom:12px}.category strong{display:block;font:17px "Playfair Display",serif}.category small{display:block;color:var(--muted);font-size:9px;letter-spacing:1px;text-transform:uppercase;margin-top:8px}
+    .shop{background:var(--cream)}.shopinner{max-width:1280px;margin:auto;padding:82px 26px}.shophead{display:flex;align-items:end;justify-content:space-between;gap:22px}.shophead h2{margin-bottom:8px}.shophead p{color:var(--muted);font-size:13px;margin:0}.searchbox{display:flex;align-items:center;background:var(--paper);border:1px solid #dfd3c0;padding:0 14px;min-width:260px}.searchbox span{color:var(--gold)}.searchbox input{border:0;outline:0;background:transparent;padding:14px 9px;width:100%;font-size:12px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:27px 0 30px}.filter{border:1px solid #d9cdbb;background:transparent;padding:10px 13px;font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#4d463d}.filter:hover,.filter.active{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+    .productgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product{background:var(--paper);border:1px solid #eee5d8;transition:.25s;min-width:0}.product:hover{transform:translateY(-5px);box-shadow:0 15px 35px #3a2a1515}.productphoto{height:300px;position:relative;overflow:hidden;background:#e9e0d4}.productphoto img{width:100%;height:100%;object-fit:cover;transition:transform .55s}.product:hover .productphoto img{transform:scale(1.06)}.pill{position:absolute;top:13px;left:13px;background:#fffdf0eF;color:#5b4930;padding:7px 10px;font-size:8px;letter-spacing:1.2px;text-transform:uppercase}.quick{position:absolute;bottom:12px;left:12px;right:12px;background:#fffdf0ed;color:var(--ink);border:0;padding:12px;font-size:9px;letter-spacing:1.3px;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:.25s}.product:hover .quick{opacity:1;transform:translateY(0)}.productinfo{padding:17px 16px}.productinfo .type{font-size:8px;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase}.productinfo h3{font-size:20px;margin:7px 0}.productinfo p{font-size:11px;color:var(--muted);line-height:1.6;min-height:35px;margin:0}.productbottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;margin-top:13px}.price{font-size:11px;font-weight:700}.enquire{font-size:8px;letter-spacing:1px;text-transform:uppercase;color:#876a38;border-bottom:1px solid var(--gold);padding-bottom:3px}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:45px}.catalogue-note{text-align:center;color:var(--muted);font-size:10px;margin:25px 0 0}
+    .featureband{background:#211b14;color:var(--cream);display:grid;grid-template-columns:1fr 1fr;min-height:410px}.featureimage{background:url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=85") center 28%/cover;min-height:410px}.featurecopy{padding:65px clamp(30px,7vw,110px);display:flex;flex-direction:column;justify-content:center}.featurecopy p{color:#c9bead;font-size:13px;line-height:1.9}.featurecopy h2{color:var(--cream)}
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{border:1px solid var(--line);padding:25px;background:#fffefa}.stars{color:var(--gold);letter-spacing:3px;font-size:12px}.review p{font:italic 17px/1.65 "Playfair Display",serif;color:#4c4337}.review small{font-size:9px;color:var(--muted);letter-spacing:1.2px;text-transform:uppercase}
+    .cta{background:var(--ink);color:var(--cream);text-align:center;padding:78px 20px}.cta h2{font-size:clamp(35px,4.5vw,52px)}.cta p{color:#c9bead;font-size:13px;line-height:1.8;margin-bottom:25px}
+    footer{background:#100e0b;color:#d9cfbf;padding:52px 26px 22px}.footgrid{max-width:1280px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px}.footgrid h4{font:18px "Playfair Display",serif;color:var(--gold-light);margin:0 0 15px}.footgrid p,.footgrid a{font-size:11px;color:#aaa091;line-height:2}.footlinks a{display:block}.copyright{max-width:1280px;margin:35px auto 0;padding-top:17px;border-top:1px solid #332b20;color:#81786c;font-size:9px;letter-spacing:.7px}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:35;background:#198754;color:white;border-radius:40px;padding:14px 19px;box-shadow:0 8px 24px #0003;font-size:11px;letter-spacing:.4px}.whatsapp:hover{background:#147447}
+    .cartpanel{position:fixed;inset:0 0 0 auto;width:min(390px,100%);background:var(--paper);z-index:60;box-shadow:-15px 0 50px #0002;padding:25px;transform:translateX(110%);transition:transform .3s;display:flex;flex-direction:column}.cartpanel.open{transform:translateX(0)}.cartshade{position:fixed;inset:0;background:#0006;z-index:55;opacity:0;pointer-events:none;transition:.3s}.cartshade.open{opacity:1;pointer-events:auto}.carttop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.carttop h3{font-size:25px;margin:0}.close{border:0;background:none;font-size:24px}.cartitems{flex:1;overflow:auto;padding:15px 0}.cartitem{padding:13px 0;border-bottom:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;gap:12px}.cartfoot{border-top:1px solid var(--line);padding-top:18px}.cartfoot p{font-size:11px;line-height:1.6;color:var(--muted)}.cartfoot .btn{width:100%;margin-top:8px}.cart-empty{font-size:12px;color:var(--muted);padding:25px 0}
+    @media(max-width:980px){.navlinks{gap:15px}.categorygrid{grid-template-columns:repeat(3,1fr)}.productgrid{grid-template-columns:repeat(2,1fr)}.productphoto{height:280px}.hero-copy{padding-left:35px}.hero-visual{background-position:45% center}}
+    @media(max-width:680px){.nav{padding:12px 16px}.brand{min-width:0}.brandname{font-size:12px}.brandname span{font-size:7px;letter-spacing:2px}.mark{width:41px;height:41px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.navright .account{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 24px 48px}.hero-visual{min-height:360px;background-position:center 25%}.hero-meta{gap:13px;flex-wrap:wrap;margin-top:30px}.trustbar{padding:18px 8px}.trustbar strong{font-size:17px}.trustbar span{font-size:7px;letter-spacing:.7px}.section,.shopinner{padding:62px 16px}.categorygrid{grid-template-columns:repeat(2,1fr);gap:9px}.category{min-height:115px;padding:18px 8px}.category strong{font-size:15px}.shophead{align-items:stretch;flex-direction:column}.searchbox{min-width:0}.filters{gap:6px}.filter{font-size:8px;padding:9px}.productgrid{gap:11px}.productphoto{height:210px}.productinfo{padding:13px 10px}.productinfo h3{font-size:17px}.productinfo p{font-size:10px}.productbottom{align-items:flex-start;flex-direction:column;gap:8px}.quick{opacity:1;transform:none;padding:9px}.featureband{grid-template-columns:1fr}.featureimage{min-height:300px}.featurecopy{padding:45px 24px}.reviews{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr;gap:25px}.footgrid>div:first-child{grid-column:1/-1}.whatsapp{right:12px;bottom:12px;padding:12px 15px}}
+  </style>
+</head>
+<body>
+  <div class="topline">A touch of luxury, made for you · Welcome to BTH Beauty Hairz</div>
+  <header class="header">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="BTH Beauty Hairz home"><span class="mark">BTH</span><span class="brandname">BTH BEAUTY HAIRZ<span>LUXURY HAIR COLLECTION</span></span></a>
+      <div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#shop">Shop all</a><a href="#story">Our story</a><a href="#contact">Contact</a></div>
+      <div class="navright"><a class="account" href="#contact">My account</a><button class="navicon" aria-label="Open shopping bag" onclick="openCart()">Bag <span class="cartcount" id="cartcount">0</span></button><button class="menu" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="kicker">The BTH hair experience</span>
+        <h1>Luxury hair.<br><em>Timeless</em> beauty.</h1>
+        <p>Find the texture that feels like you. Explore beautiful hair styles curated to complement your confidence, your individuality and every version of your beauty.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#shop">Discover the collection&nbsp; ↗</a><a class="btn btn-line" href="#collections">Explore textures</a></div>
+        <div class="hero-meta"><span>Beautiful textures</span><span>Personal service</span></div>
+      </div>
+      <div class="hero-visual"><div class="hero-note">Your beauty.<br>Your signature.</div></div>
+    </section>
+
+    <div class="trustbar"><div><strong>01</strong><span>Find your texture</span></div><div><strong>02</strong><span>Choose your style</span></div><div><strong>03</strong><span>Order with confidence</span></div></div>
+
+    <section class="section" id="collections">
+      <div class="sectionhead"><span class="kicker">Find your signature look</span><h2>Explore our collections</h2><p>From sleek and polished to soft, flowing waves — discover the hair collection that speaks to your style.</p></div>
+      <div class="categorygrid" id="categorygrid"></div>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="shopinner">
+        <div class="shophead"><div><span class="kicker">The BTH edit</span><h2>Find your perfect hair</h2><p>Explore our signature textures and styles.</p></div><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search the collection..." aria-label="Search products"></label></div>
+        <div class="filters" id="filters"></div>
+        <div class="productgrid" id="products"></div>
+        <p class="catalogue-note">This is a design preview. Product availability, final photos and prices will be added through your store dashboard.</p>
+      </div>
+    </section>
+
+    <section class="featureband" id="story"><div class="featureimage" role="img" aria-label="Beauty portrait"></div><div class="featurecopy"><span class="kicker">The BTH philosophy</span><h2>Beauty is in every detail.</h2><p>At BTH Beauty Hairz, we believe the right hair is more than a style — it's the confidence you carry with it. We're creating a destination for beautiful textures, considered choices and a personal shopping experience.</p><p>Not sure which texture is right for you? Our team is happy to help you find your look.</p><div><a class="btn btn-gold" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20please%20help%20me%20choose%20a%20hair%20texture." target="_blank" rel="noopener">Let's find your look ↗</a></div></div></section>
+
+    <section class="section"><div class="sectionhead"><span class="kicker">The BTH promise</span><h2>A lovely experience, every step.</h2><p>From choosing your style to asking a question, we're here to make your shopping experience feel special.</p></div><div class="reviews"><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“A beautiful hair experience starts with finding the style that feels right for you.”</p><small>Our promise to every customer</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Your questions matter. We're happy to help you choose your next favourite look.”</p><small>Personal customer care</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Every detail should feel considered — because your beauty deserves it.”</p><small>The BTH philosophy</small></article></div></section>
+
+    <section class="cta" id="contact"><span class="kicker" style="justify-content:center">Your next look starts here</span><h2>Let's find your beautiful.</h2><p>Need help choosing a texture, checking availability or placing an order?<br>Speak with the BTH Beauty Hairz team.</p><a class="btn btn-gold" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></section>
+  </main>
+
+  <footer><div class="footgrid"><div><a class="brand" href="#home"><span class="mark">BTH</span><span class="brandname" style="color:#f7f1e7">BTH BEAUTY HAIRZ<span style="color:#a99e8d">LUXURY HAIR COLLECTION</span></span></a><p>Luxury hair. Timeless beauty.<br>Thank you for choosing BTH Beauty Hairz.</p></div><div class="footlinks"><h4>Discover</h4><a href="#shop">Shop all</a><a href="#collections">Hair collections</a><a href="#story">Our story</a></div><div class="footlinks"><h4>Get in touch</h4><a href="https://wa.me/2349038992067" target="_blank" rel="noopener">WhatsApp: +234 903 899 2067</a><a href="#contact">Customer care</a></div></div><div class="copyright">© 2026 BTH BEAUTY HAIRZ. ALL RIGHTS RESERVED. · WEBSITE PREVIEW</div></footer>
+
+  <div class="cartshade" id="cartshade" onclick="closeCart()"></div>
+  <aside class="cartpanel" id="cartpanel" aria-label="Shopping bag">
+    <div class="carttop"><h3>Your shopping bag</h3><button class="close" aria-label="Close shopping bag" onclick="closeCart()">×</button></div>
+    <div class="cartitems" id="cartitems"><div class="cart-empty">Your bag is waiting for something beautiful.</div></div>
+    <div class="cartfoot"><p>Prices and availability will be confirmed by our team before payment.</p><a class="btn btn-gold" id="cartwhatsapp" href="https://wa.me/2349038992067" target="_blank" rel="noopener">Send enquiry to WhatsApp ↗</a></div>
+  </aside>
+  <a class="whatsapp" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">◉ WhatsApp us</a>
+
+<script>
+const WA="2349038992067";
+const categories=["All hair","Bone Straight","Body Wave","Deep Wave","Closure","Frontal","Ready-made Wigs","Pixie Cut","Loose Wave","Curly Hair","Water Wave","Other Hair Products"];
+const symbols={"All hair":"✧","Bone Straight":"Ⅱ","Body Wave":"≈","Deep Wave":"≋","Closure":"◇","Frontal":"✦","Ready-made Wigs":"♕","Pixie Cut":"✂","Loose Wave":"∿","Curly Hair":"◎","Water Wave":"〰","Other Hair Products":"✧"};
+const products=[
+{name:"Silky Bone Straight",category:"Bone Straight",desc:"Sleek, smooth and effortlessly polished.",image:"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"},
+{name:"Classic Body Wave",category:"Body Wave",desc:"Soft waves with beautiful movement.",image:"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85"},
+{name:"Deep Wave Signature",category:"Deep Wave",desc:"Defined waves with a full, glamorous finish.",image:"https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85"},
+{name:"Lace Closure",category:"Closure",desc:"A seamless finishing touch for your install.",image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85"},
+{name:"Lace Frontal",category:"Frontal",desc:"Versatile styling with a natural-looking finish.",image:"https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=900&q=85"},
+{name:"Everyday Ready-made Wig",category:"Ready-made Wigs",desc:"A beautiful style made easy to wear.",image:"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85"},
+{name:"Chic Pixie Style",category:"Pixie Cut",desc:"A bold, chic look with effortless attitude.",image:"https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85"},
+{name:"Soft Loose Wave",category:"Loose Wave",desc:"Relaxed waves for a soft, romantic look.",image:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85"},
+{name:"Natural Curly Texture",category:"Curly Hair",desc:"Beautiful curls with texture and volume.",image:"https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85"},
+{name:"Water Wave Glam",category:"Water Wave",desc:"Flowing waves with a soft, textured finish.",image:"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85"},
+{name:"Your Custom Hair Request",category:"Other Hair Products",desc:"Tell us the style or accessory you're looking for.",image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85"}
+];
+let active="All hair";let bag=[];
+function renderCategories(){document.getElementById("categorygrid").innerHTML=categories.slice(1).map(c=>`<a class="category" href="#shop" onclick="choose('${c}')"><div class="symbol">${symbols[c]}</div><strong>${c}</strong><small>Explore collection ↗</small></a>`).join("")}
+function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${c===active?"active":""}" onclick="choose('${c}')">${c}</button>`).join("")}
+function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map((p,i)=>`<article class="product"><div class="productphoto"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.name.replace(/'/g,"\\'")}')">Add to enquiry bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">Price on request</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
+function choose(c){active=c;renderFilters();renderProducts()}
+function addToBag(name){bag.push(name);document.getElementById("cartcount").textContent=bag.length;renderBag();openCart()}
+function renderBag(){const box=document.getElementById("cartitems");box.innerHTML=bag.length?bag.map((name,i)=>`<div class="cartitem"><span>${i+1}. ${name}</span><button class="navicon" aria-label="Remove ${name}" onclick="removeItem(${i})">×</button></div>`).join(""):'<div class="cart-empty">Your bag is waiting for something beautiful.</div>';const msg=bag.length?"Hello BTH Beauty Hairz, I would like to enquire about these products:\n"+bag.map((x,i)=>(i+1)+". "+x).join("\n")+"\nPlease confirm prices, lengths and availability.": "Hello BTH Beauty Hairz, I would like to make an enquiry.";document.getElementById("cartwhatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
+function removeItem(i){bag.splice(i,1);document.getElementById("cartcount").textContent=bag.length;renderBag()}
+function openCart(){document.getElementById("cartpanel").classList.add("open");document.getElementById("cartshade").classList.add("open")}
+function closeCart(){document.getElementById("cartpanel").classList.remove("open");document.getElementById("cartshade").classList.remove("open")}
+document.getElementById("search").addEventListener("input",renderProducts);renderCategories();renderFilters();renderProducts();renderBag();
+</script>
+</body>
+</html>
