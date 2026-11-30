@@ -38,6 +38,7 @@
     footer{background:#100e0b;color:#d9cfbf;padding:52px 26px 22px}.footgrid{max-width:1280px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px}.footgrid h4{font:18px "Playfair Display",serif;color:var(--gold-light);margin:0 0 15px}.footgrid p,.footgrid a{font-size:11px;color:#aaa091;line-height:2}.footlinks a{display:block}.copyright{max-width:1280px;margin:35px auto 0;padding-top:17px;border-top:1px solid #332b20;color:#81786c;font-size:9px;letter-spacing:.7px}
     .whatsapp{position:fixed;right:22px;bottom:22px;z-index:35;background:#198754;color:white;border-radius:40px;padding:14px 19px;box-shadow:0 8px 24px #0003;font-size:11px;letter-spacing:.4px}.whatsapp:hover{background:#147447}
     .cartpanel{position:fixed;inset:0 0 0 auto;width:min(390px,100%);background:var(--paper);z-index:60;box-shadow:-15px 0 50px #0002;padding:25px;transform:translateX(110%);transition:transform .3s;display:flex;flex-direction:column}.cartpanel.open{transform:translateX(0)}.cartshade{position:fixed;inset:0;background:#0006;z-index:55;opacity:0;pointer-events:none;transition:.3s}.cartshade.open{opacity:1;pointer-events:auto}.carttop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.carttop h3{font-size:25px;margin:0}.close{border:0;background:none;font-size:24px}.cartitems{flex:1;overflow:auto;padding:15px 0}.cartitem{padding:13px 0;border-bottom:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;gap:12px}.cartfoot{border-top:1px solid var(--line);padding-top:18px}.cartfoot p{font-size:11px;line-height:1.6;color:var(--muted)}.cartfoot .btn{width:100%;margin-top:8px}.cart-empty{font-size:12px;color:var(--muted);padding:25px 0}
+    .qtytools{display:flex;align-items:center;gap:9px}.qtytools button{width:25px;height:25px;border:1px solid var(--line);background:white}.cart-total{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin:10px 0}.checkout-shade{position:fixed;inset:0;background:#0008;z-index:80;display:none;align-items:center;justify-content:center;padding:16px}.checkout-shade.open{display:flex}.checkout-modal{background:var(--paper);width:min(620px,100%);max-height:92vh;overflow:auto;padding:28px;box-shadow:0 20px 70px #0004}.checkout-modal h2{font-size:32px;margin:0 0 8px}.checkout-modal .sub{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 20px}.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.checkout-field{display:flex;flex-direction:column;gap:6px}.checkout-field.full{grid-column:1/-1}.checkout-field label{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#6c6255}.checkout-field input,.checkout-field textarea{width:100%;padding:12px;border:1px solid #d9cdbb;background:white;font-size:13px}.checkout-field textarea{min-height:75px;resize:vertical}.checkout-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.checkout-actions .btn{cursor:pointer}.checkout-error{color:#a33324;font-size:12px;margin-top:12px}.checkout-success{text-align:center;padding:18px 4px}.checkout-success .order-number{font:26px "Playfair Display",serif;color:#8b6a36;margin:14px 0}.checkout-success p{font-size:13px;line-height:1.7;color:var(--muted)}@media(max-width:520px){.checkout-grid{grid-template-columns:1fr}.checkout-field.full{grid-column:auto}.checkout-modal{padding:22px 17px}}
     @media(max-width:980px){.navlinks{gap:15px}.categorygrid{grid-template-columns:repeat(3,1fr)}.productgrid{grid-template-columns:repeat(2,1fr)}.productphoto{height:280px}.hero-copy{padding-left:35px}.hero-visual{background-position:45% center}}
     @media(max-width:680px){.nav{padding:12px 16px}.brand{min-width:0}.brandname{font-size:12px}.brandname span{font-size:7px;letter-spacing:2px}.mark{width:41px;height:41px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.navright .account{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 24px 48px}.hero-visual{min-height:360px;background-position:center 25%}.hero-meta{gap:13px;flex-wrap:wrap;margin-top:30px}.trustbar{padding:18px 8px}.trustbar strong{font-size:17px}.trustbar span{font-size:7px;letter-spacing:.7px}.section,.shopinner{padding:62px 16px}.categorygrid{grid-template-columns:repeat(2,1fr);gap:9px}.category{min-height:115px;padding:18px 8px}.category strong{font-size:15px}.shophead{align-items:stretch;flex-direction:column}.searchbox{min-width:0}.filters{gap:6px}.filter{font-size:8px;padding:9px}.productgrid{gap:11px}.productphoto{height:210px}.productinfo{padding:13px 10px}.productinfo h3{font-size:17px}.productinfo p{font-size:10px}.productbottom{align-items:flex-start;flex-direction:column;gap:8px}.quick{opacity:1;transform:none;padding:9px}.featureband{grid-template-columns:1fr}.featureimage{min-height:300px}.featurecopy{padding:45px 24px}.reviews{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr;gap:25px}.footgrid>div:first-child{grid-column:1/-1}.whatsapp{right:12px;bottom:12px;padding:12px 15px}}
   </style>
@@ -76,7 +77,7 @@
         <div class="shophead"><div><span class="kicker">The BTH edit</span><h2>Find your perfect hair</h2><p>Explore our signature textures and styles.</p></div><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search the collection..." aria-label="Search products"></label></div>
         <div class="filters" id="filters"></div>
         <div class="productgrid" id="products"></div>
-        <p class="catalogue-note">This is a design preview. Product availability, final photos and prices will be added through your store dashboard.</p>
+        <p class="catalogue-note">Live products and prices are supplied by BTH Beauty Hairz. Add your selections to the bag to place an order.</p>
       </div>
     </section>
 
@@ -87,14 +88,36 @@
     <section class="cta" id="contact"><span class="kicker" style="justify-content:center">Your next look starts here</span><h2>Let's find your beautiful.</h2><p>Need help choosing a texture, checking availability or placing an order?<br>Speak with the BTH Beauty Hairz team.</p><a class="btn btn-gold" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></section>
   </main>
 
-  <footer><div class="footgrid"><div><a class="brand" href="#home"><span class="mark">BTH</span><span class="brandname" style="color:#f7f1e7">BTH BEAUTY HAIRZ<span style="color:#a99e8d">LUXURY HAIR COLLECTION</span></span></a><p>Luxury hair. Timeless beauty.<br>Thank you for choosing BTH Beauty Hairz.</p></div><div class="footlinks"><h4>Discover</h4><a href="#/shop">Shop all</a><a href="#/collections">Hair collections</a><a href="#/story">Our story</a></div><div class="footlinks"><h4>Get in touch</h4><a href="https://wa.me/2349038992067" target="_blank" rel="noopener">WhatsApp: +234 903 899 2067</a><a href="#/contact">Customer care</a></div></div><div class="copyright">© 2026 BTH BEAUTY HAIRZ. ALL RIGHTS RESERVED. · WEBSITE PREVIEW</div></footer>
+  <footer><div class="footgrid"><div><a class="brand" href="#home"><span class="mark">BTH</span><span class="brandname" style="color:#f7f1e7">BTH BEAUTY HAIRZ<span style="color:#a99e8d">LUXURY HAIR COLLECTION</span></span></a><p>Luxury hair. Timeless beauty.<br>Thank you for choosing BTH Beauty Hairz.</p></div><div class="footlinks"><h4>Discover</h4><a href="#/shop">Shop all</a><a href="#/collections">Hair collections</a><a href="#/story">Our story</a></div><div class="footlinks"><h4>Get in touch</h4><a href="https://wa.me/2349038992067" target="_blank" rel="noopener">WhatsApp: +234 903 899 2067</a><a href="#/contact">Customer care</a></div></div><div class="copyright">© 2026 BTH BEAUTY HAIRZ. ALL RIGHTS RESERVED. · LUXURY HAIR. TIMELESS BEAUTY.</div></footer>
 
   <div class="cartshade" id="cartshade" onclick="closeCart()"></div>
   <aside class="cartpanel" id="cartpanel" aria-label="Shopping bag">
     <div class="carttop"><h3>Your shopping bag</h3><button class="close" aria-label="Close shopping bag" onclick="closeCart()">×</button></div>
     <div class="cartitems" id="cartitems"><div class="cart-empty">Your bag is waiting for something beautiful.</div></div>
-    <div class="cartfoot"><p>Prices and availability will be confirmed by our team before payment.</p><a class="btn btn-gold" id="cartwhatsapp" href="https://wa.me/2349038992067" target="_blank" rel="noopener">Send enquiry to WhatsApp ↗</a></div>
+    <div class="cartfoot"><div class="cart-total"><span>Subtotal</span><span id="carttotal">₦0</span></div><p>Delivery charges will be confirmed by our team. Payment arrangements follow order review.</p><button class="btn btn-gold" id="checkoutButton" type="button" onclick="openCheckout()">Proceed to checkout</button><a class="enquire" id="cartwhatsapp" href="https://wa.me/2349038992067" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:14px">Prefer to enquire on WhatsApp? ↗</a></div>
   </aside>
+  <div class="checkout-shade" id="checkoutShade" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-modal">
+      <div id="checkoutFormWrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="kicker">Secure order submission</span><button class="close" type="button" onclick="closeCheckout()" aria-label="Close checkout">×</button></div>
+        <h2 id="checkoutTitle">Delivery details</h2><p class="sub">Please enter the details for your delivery. You can place your order without creating an account. BTH will confirm delivery charges and payment arrangements with you.</p>
+        <form id="checkoutForm" onsubmit="submitCheckout(event)">
+          <div class="checkout-grid">
+            <div class="checkout-field"><label for="customerName">Full name *</label><input id="customerName" name="customerName" required minlength="2" maxlength="120" autocomplete="name"></div>
+            <div class="checkout-field"><label for="customerPhone">Phone / WhatsApp *</label><input id="customerPhone" name="customerPhone" required minlength="7" maxlength="30" autocomplete="tel"></div>
+            <div class="checkout-field full"><label for="customerEmail">Email (optional)</label><input id="customerEmail" name="customerEmail" type="email" maxlength="254" autocomplete="email"></div>
+            <div class="checkout-field full"><label for="deliveryAddress">Delivery address *</label><textarea id="deliveryAddress" name="deliveryAddress" required minlength="5" maxlength="500" autocomplete="street-address"></textarea></div>
+            <div class="checkout-field"><label for="deliveryCity">City / town *</label><input id="deliveryCity" name="deliveryCity" required minlength="2" maxlength="100" autocomplete="address-level2"></div>
+            <div class="checkout-field"><label for="deliveryState">State *</label><input id="deliveryState" name="deliveryState" required minlength="2" maxlength="100" autocomplete="address-level1"></div>
+            <div class="checkout-field full"><label for="deliveryNote">Delivery note (optional)</label><textarea id="deliveryNote" name="deliveryNote" maxlength="500" placeholder="Landmark, preferred delivery instructions..."></textarea></div>
+          </div>
+          <div id="checkoutError" class="checkout-error" role="alert"></div>
+          <div class="checkout-actions"><button class="btn btn-gold" id="placeOrderButton" type="submit">Place order</button><button class="btn" type="button" onclick="closeCheckout()">Back to bag</button></div>
+        </form>
+      </div>
+      <div id="checkoutSuccess" class="checkout-success" hidden><div class="kicker" style="justify-content:center">Thank you for shopping BTH</div><h2>Order received</h2><div class="order-number" id="successOrderNumber"></div><p id="successOrderText">Your order has been submitted. Our team will contact you to confirm delivery and payment.</p><div class="checkout-actions" style="justify-content:center"><a class="btn btn-gold" id="successWhatsApp" target="_blank" rel="noopener">Send order details on WhatsApp ↗</a><button class="btn" type="button" onclick="finishCheckout()">Continue shopping</button></div></div>
+    </div>
+  </div>
   <a class="whatsapp" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">◉ WhatsApp us</a>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -123,13 +146,73 @@ const products=[
 let active="All hair";let bag=[];
 function renderCategories(){document.getElementById("categorygrid").innerHTML=categories.slice(1).map(c=>`<a class="category" href="#/category/${encodeURIComponent(c)}"><div class="symbol">${symbols[c]}</div><strong>${c}</strong><small>Explore collection ↗</small></a>`).join("")}
 function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${c===active?"active":""}" onclick="choose('${c}')">${c}</button>`).join("")}
-function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map((p,i)=>`<article class="product"><div class="productphoto"><img src="${p.image || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.name.replace(/'/g,"\\'")}')">Add to enquiry bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">${p.price!=null ? "₦"+Number(p.price).toLocaleString("en-NG") : "Price on request"}</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
+function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="productphoto"><img src="${p.image || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.id || ""}')">Add to bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">${p.price!=null ? "₦"+Number(p.price).toLocaleString("en-NG") : "Price on request"}</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
 function choose(c){active=c;renderFilters();renderProducts()}
-function addToBag(name){bag.push(name);document.getElementById("cartcount").textContent=bag.length;renderBag();openCart()}
-function renderBag(){const box=document.getElementById("cartitems");box.innerHTML=bag.length?bag.map((name,i)=>`<div class="cartitem"><span>${i+1}. ${name}</span><button class="navicon" aria-label="Remove ${name}" onclick="removeItem(${i})">×</button></div>`).join(""):'<div class="cart-empty">Your bag is waiting for something beautiful.</div>';const msg=bag.length?"Hello BTH Beauty Hairz, I would like to enquire about these products:\n"+bag.map((x,i)=>(i+1)+". "+x).join("\n")+"\nPlease confirm prices, lengths and availability.": "Hello BTH Beauty Hairz, I would like to make an enquiry.";document.getElementById("cartwhatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
-function removeItem(i){bag.splice(i,1);document.getElementById("cartcount").textContent=bag.length;renderBag()}
+function money(n){return "₦"+Number(n||0).toLocaleString("en-NG")}
+function addToBag(productId){
+  const product=products.find(p=>String(p.id||"")===String(productId));
+  if(!product || !product.id){alert("This item is not yet available for online checkout. Please contact BTH on WhatsApp.");return;}
+  if(product.price==null){alert("The price for this item is being confirmed. Please contact BTH on WhatsApp.");return;}
+  const existing=bag.find(x=>x.id===product.id);
+  if(existing){if(existing.quantity>=10){alert("Maximum quantity per product is 10.");return;}existing.quantity++;}
+  else bag.push({id:product.id,name:product.name,price:Number(product.price),quantity:1});
+  renderBag();openCart();
+}
+function renderBag(){
+  const box=document.getElementById("cartitems");
+  box.innerHTML=bag.length?bag.map((item,i)=>`<div class="cartitem"><div style="flex:1"><strong>${item.name}</strong><div style="color:var(--muted);margin-top:5px">${money(item.price)} each</div><div class="qtytools" style="margin-top:8px"><button type="button" aria-label="Decrease quantity" onclick="changeQty(${i},-1)">−</button><span>${item.quantity}</span><button type="button" aria-label="Increase quantity" onclick="changeQty(${i},1)">+</button></div></div><button class="navicon" aria-label="Remove ${item.name}" onclick="removeItem(${i})">×</button></div>`).join(""):'<div class="cart-empty">Your bag is waiting for something beautiful.</div>';
+  document.getElementById("cartcount").textContent=bag.reduce((n,x)=>n+x.quantity,0);
+  document.getElementById("carttotal").textContent=money(bag.reduce((n,x)=>n+x.price*x.quantity,0));
+  document.getElementById("checkoutButton").disabled=!bag.length;
+  document.getElementById("checkoutButton").style.opacity=bag.length?"1":".5";
+  const msg=bag.length?"Hello BTH Beauty Hairz, I would like to enquire about these products:\n"+bag.map((x,i)=>(i+1)+". "+x.name+" x "+x.quantity).join("\n")+"\nPlease confirm delivery and payment details.":"Hello BTH Beauty Hairz, I would like to make an enquiry.";
+  document.getElementById("cartwhatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+}
+function changeQty(i,delta){if(!bag[i])return;bag[i].quantity+=delta;if(bag[i].quantity<1)bag.splice(i,1);if(bag[i]&&bag[i].quantity>10)bag[i].quantity=10;renderBag()}
+function removeItem(i){bag.splice(i,1);renderBag()}
 function openCart(){document.getElementById("cartpanel").classList.add("open");document.getElementById("cartshade").classList.add("open")}
 function closeCart(){document.getElementById("cartpanel").classList.remove("open");document.getElementById("cartshade").classList.remove("open")}
+function openCheckout(){
+  if(!bag.length){alert("Your bag is empty.");return;}
+  if(bag.some(x=>!x.id)){alert("One or more products need to be refreshed. Please reload the shop and try again.");return;}
+  document.getElementById("checkoutError").textContent="";
+  document.getElementById("checkoutFormWrap").hidden=false;
+  document.getElementById("checkoutSuccess").hidden=true;
+  document.getElementById("checkoutShade").classList.add("open");
+}
+function closeCheckout(){document.getElementById("checkoutShade").classList.remove("open")}
+async function submitCheckout(event){
+  event.preventDefault();
+  const form=event.currentTarget;
+  const btn=document.getElementById("placeOrderButton");
+  const errorBox=document.getElementById("checkoutError");
+  errorBox.textContent="";btn.disabled=true;btn.textContent="Submitting order…";
+  const value=id=>document.getElementById(id).value.trim();
+  try{
+    const payload={
+      p_customer_name:value("customerName"),p_customer_phone:value("customerPhone"),p_customer_email:value("customerEmail")||null,
+      p_delivery_address:value("deliveryAddress"),p_delivery_city:value("deliveryCity"),p_delivery_state:value("deliveryState"),
+      p_delivery_note:value("deliveryNote"),p_items:bag.map(x=>({product_id:x.id,quantity:x.quantity}))
+    };
+    const {data,error}=await bthSupabase.rpc("bth_place_order",payload);
+    if(error)throw error;
+    const result=Array.isArray(data)?data[0]:data;
+    if(!result || !result.created_order_number)throw new Error("The order was submitted but the confirmation number was not returned. Please contact BTH before submitting again.");
+    const total=Number(result.confirmed_total||0);
+    document.getElementById("successOrderNumber").textContent=result.created_order_number;
+    document.getElementById("successOrderText").textContent="Your order has been received. Order subtotal: "+money(total)+". BTH Beauty Hairz will contact you to confirm delivery charges and payment arrangements. No payment has been taken on this website.";
+    const waText="Hello BTH Beauty Hairz, I have just placed an order on your website.\nOrder: "+result.created_order_number+"\nName: "+payload.p_customer_name+"\nPhone: "+payload.p_customer_phone+"\nItems: "+bag.map(x=>x.name+" x "+x.quantity).join(", ")+"\nOrder subtotal: "+money(total)+"\nPlease confirm delivery and payment details.";
+    document.getElementById("successWhatsApp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(waText);
+    document.getElementById("checkoutFormWrap").hidden=true;
+    document.getElementById("checkoutSuccess").hidden=false;
+    bag=[];renderBag();form.reset();
+  }catch(err){
+    console.error("BTH checkout error",err);
+    errorBox.textContent=(err&&err.message)?err.message:"We could not submit your order. Please try again or contact us on WhatsApp.";
+  }finally{btn.disabled=false;btn.textContent="Place order";}
+}
+function finishCheckout(){closeCheckout();closeCart();document.getElementById("checkoutForm").reset();document.getElementById("checkoutFormWrap").hidden=false;document.getElementById("checkoutSuccess").hidden=true;}
+
 document.getElementById("search").addEventListener("input",renderProducts);renderCategories();renderFilters();renderProducts();renderBag();
 
 async function loadLiveCatalog(){
