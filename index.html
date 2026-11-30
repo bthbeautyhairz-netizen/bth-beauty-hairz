@@ -12,7 +12,7 @@
   <style>
     :root{--ink:#17130f;--ink2:#211b14;--cream:#f7f1e7;--paper:#fffdf9;--gold:#bd9655;--gold-light:#e1c58e;--muted:#81796d;--line:#e9dfcf;--white:#fff}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}
-    .topline{background:var(--ink);color:#e8d9bc;text-align:center;padding:9px 15px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .route-hidden{display:none!important}.page-heading{max-width:1280px;margin:0 auto;padding:52px 26px 0;background:var(--cream)}.page-heading .kicker{margin-bottom:10px}.topline{background:var(--ink);color:#e8d9bc;text-align:center;padding:9px 15px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
     .header{position:sticky;top:0;z-index:30;background:rgba(255,253,249,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(189,150,85,.2)}
     .nav{max-width:1280px;margin:auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{display:flex;align-items:center;gap:12px;min-width:225px}.mark{width:47px;height:47px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 16px "Playfair Display",serif;letter-spacing:-1px;position:relative}.mark:after{content:"";position:absolute;inset:4px;border:1px solid rgba(189,150,85,.35)}
@@ -46,9 +46,9 @@
   <div class="topline">A touch of luxury, made for you · Welcome to BTH Beauty Hairz</div>
   <header class="header">
     <nav class="nav">
-      <a class="brand" href="#home" aria-label="BTH Beauty Hairz home"><span class="mark">BTH</span><span class="brandname">BTH BEAUTY HAIRZ<span>LUXURY HAIR COLLECTION</span></span></a>
-      <div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#shop">Shop all</a><a href="#story">Our story</a><a href="#contact">Contact</a></div>
-      <div class="navright"><a class="account" href="#contact">My account</a><button class="navicon" aria-label="Open shopping bag" onclick="openCart()">Bag <span class="cartcount" id="cartcount">0</span></button><button class="menu" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
+      <a class="brand" href="#/home" aria-label="BTH Beauty Hairz home"><span class="mark">BTH</span><span class="brandname">BTH BEAUTY HAIRZ<span>LUXURY HAIR COLLECTION</span></span></a>
+      <div class="navlinks" id="navlinks"><a href="#/home">Home</a><a href="#/collections">Collections</a><a href="#/shop">Shop all</a><a href="#/story">Our story</a><a href="#/contact">Contact</a></div>
+      <div class="navright"><a class="account" href="#/contact">Contact</a><button class="navicon" aria-label="Open shopping bag" onclick="openCart()">Bag <span class="cartcount" id="cartcount">0</span></button><button class="menu" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button></div>
     </nav>
   </header>
 
@@ -58,13 +58,13 @@
         <span class="kicker">The BTH hair experience</span>
         <h1>Luxury hair.<br><em>Timeless</em> beauty.</h1>
         <p>Find the texture that feels like you. Explore beautiful hair styles curated to complement your confidence, your individuality and every version of your beauty.</p>
-        <div class="hero-actions"><a class="btn btn-gold" href="#shop">Discover the collection&nbsp; ↗</a><a class="btn btn-line" href="#collections">Explore textures</a></div>
+        <div class="hero-actions"><a class="btn btn-gold" href="#/shop">Discover the collection&nbsp; ↗</a><a class="btn btn-line" href="#/collections">Explore textures</a></div>
         <div class="hero-meta"><span>Beautiful textures</span><span>Personal service</span></div>
       </div>
       <div class="hero-visual"><div class="hero-note">Your beauty.<br>Your signature.</div></div>
     </section>
 
-    <div class="trustbar"><div><strong>01</strong><span>Find your texture</span></div><div><strong>02</strong><span>Choose your style</span></div><div><strong>03</strong><span>Order with confidence</span></div></div>
+    <div class="trustbar" id="trustbar"><div><strong>01</strong><span>Find your texture</span></div><div><strong>02</strong><span>Choose your style</span></div><div><strong>03</strong><span>Order with confidence</span></div></div>
 
     <section class="section" id="collections">
       <div class="sectionhead"><span class="kicker">Find your signature look</span><h2>Explore our collections</h2><p>From sleek and polished to soft, flowing waves — discover the hair collection that speaks to your style.</p></div>
@@ -82,12 +82,12 @@
 
     <section class="featureband" id="story"><div class="featureimage" role="img" aria-label="Beauty portrait"></div><div class="featurecopy"><span class="kicker">The BTH philosophy</span><h2>Beauty is in every detail.</h2><p>At BTH Beauty Hairz, we believe the right hair is more than a style — it's the confidence you carry with it. We're creating a destination for beautiful textures, considered choices and a personal shopping experience.</p><p>Not sure which texture is right for you? Our team is happy to help you find your look.</p><div><a class="btn btn-gold" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20please%20help%20me%20choose%20a%20hair%20texture." target="_blank" rel="noopener">Let's find your look ↗</a></div></div></section>
 
-    <section class="section"><div class="sectionhead"><span class="kicker">The BTH promise</span><h2>A lovely experience, every step.</h2><p>From choosing your style to asking a question, we're here to make your shopping experience feel special.</p></div><div class="reviews"><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“A beautiful hair experience starts with finding the style that feels right for you.”</p><small>Our promise to every customer</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Your questions matter. We're happy to help you choose your next favourite look.”</p><small>Personal customer care</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Every detail should feel considered — because your beauty deserves it.”</p><small>The BTH philosophy</small></article></div></section>
+    <section class="section" id="promise"><div class="sectionhead"><span class="kicker">The BTH promise</span><h2>A lovely experience, every step.</h2><p>From choosing your style to asking a question, we're here to make your shopping experience feel special.</p></div><div class="reviews"><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“A beautiful hair experience starts with finding the style that feels right for you.”</p><small>Our promise to every customer</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Your questions matter. We're happy to help you choose your next favourite look.”</p><small>Personal customer care</small></article><article class="review"><div class="stars">✧ ✧ ✧ ✧ ✧</div><p>“Every detail should feel considered — because your beauty deserves it.”</p><small>The BTH philosophy</small></article></div></section>
 
     <section class="cta" id="contact"><span class="kicker" style="justify-content:center">Your next look starts here</span><h2>Let's find your beautiful.</h2><p>Need help choosing a texture, checking availability or placing an order?<br>Speak with the BTH Beauty Hairz team.</p><a class="btn btn-gold" href="https://wa.me/2349038992067?text=Hello%20BTH%20Beauty%20Hairz%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></section>
   </main>
 
-  <footer><div class="footgrid"><div><a class="brand" href="#home"><span class="mark">BTH</span><span class="brandname" style="color:#f7f1e7">BTH BEAUTY HAIRZ<span style="color:#a99e8d">LUXURY HAIR COLLECTION</span></span></a><p>Luxury hair. Timeless beauty.<br>Thank you for choosing BTH Beauty Hairz.</p></div><div class="footlinks"><h4>Discover</h4><a href="#shop">Shop all</a><a href="#collections">Hair collections</a><a href="#story">Our story</a></div><div class="footlinks"><h4>Get in touch</h4><a href="https://wa.me/2349038992067" target="_blank" rel="noopener">WhatsApp: +234 903 899 2067</a><a href="#contact">Customer care</a></div></div><div class="copyright">© 2026 BTH BEAUTY HAIRZ. ALL RIGHTS RESERVED. · WEBSITE PREVIEW</div></footer>
+  <footer><div class="footgrid"><div><a class="brand" href="#home"><span class="mark">BTH</span><span class="brandname" style="color:#f7f1e7">BTH BEAUTY HAIRZ<span style="color:#a99e8d">LUXURY HAIR COLLECTION</span></span></a><p>Luxury hair. Timeless beauty.<br>Thank you for choosing BTH Beauty Hairz.</p></div><div class="footlinks"><h4>Discover</h4><a href="#/shop">Shop all</a><a href="#/collections">Hair collections</a><a href="#/story">Our story</a></div><div class="footlinks"><h4>Get in touch</h4><a href="https://wa.me/2349038992067" target="_blank" rel="noopener">WhatsApp: +234 903 899 2067</a><a href="#/contact">Customer care</a></div></div><div class="copyright">© 2026 BTH BEAUTY HAIRZ. ALL RIGHTS RESERVED. · WEBSITE PREVIEW</div></footer>
 
   <div class="cartshade" id="cartshade" onclick="closeCart()"></div>
   <aside class="cartpanel" id="cartpanel" aria-label="Shopping bag">
@@ -115,7 +115,7 @@ const products=[
 {name:"Your Custom Hair Request",category:"Other Hair Products",desc:"Tell us the style or accessory you're looking for.",image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85"}
 ];
 let active="All hair";let bag=[];
-function renderCategories(){document.getElementById("categorygrid").innerHTML=categories.slice(1).map(c=>`<a class="category" href="#shop" onclick="choose('${c}')"><div class="symbol">${symbols[c]}</div><strong>${c}</strong><small>Explore collection ↗</small></a>`).join("")}
+function renderCategories(){document.getElementById("categorygrid").innerHTML=categories.slice(1).map(c=>`<a class="category" href="#/category/${encodeURIComponent(c)}"><div class="symbol">${symbols[c]}</div><strong>${c}</strong><small>Explore collection ↗</small></a>`).join("")}
 function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${c===active?"active":""}" onclick="choose('${c}')">${c}</button>`).join("")}
 function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All hair"||p.category===active)&&(p.name+" "+p.category+" "+p.desc).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.length?list.map((p,i)=>`<article class="product"><div class="productphoto"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="pill">${p.category}</span><button class="quick" onclick="addToBag('${p.name.replace(/'/g,"\\'")}')">Add to enquiry bag +</button></div><div class="productinfo"><span class="type">BTH BEAUTY HAIRZ</span><h3>${p.name}</h3><p>${p.desc}</p><div class="productbottom"><span class="price">Price on request</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Hello BTH Beauty Hairz, I am interested in "+p.name+". Please share available lengths, price and stock.")}">Ask about this style ↗</a></div></div></article>`).join(""):'<div class="empty">No styles found. Try another search or category.</div>'}
 function choose(c){active=c;renderFilters();renderProducts()}
@@ -126,5 +126,41 @@ function openCart(){document.getElementById("cartpanel").classList.add("open");d
 function closeCart(){document.getElementById("cartpanel").classList.remove("open");document.getElementById("cartshade").classList.remove("open")}
 document.getElementById("search").addEventListener("input",renderProducts);renderCategories();renderFilters();renderProducts();renderBag();
 </script>
+
+<script>
+// Page navigation: each menu choice opens its own focused view while keeping the BTH design.
+const routeSections = ['home','trustbar','collections','shop','story','promise','contact'];
+function goToCategory(category){ location.hash = '#/category/' + encodeURIComponent(category); }
+function renderRoute(){
+  const raw = decodeURIComponent(location.hash.replace(/^#\/?/, '') || 'home');
+  const parts = raw.split('/');
+  const page = parts[0] || 'home';
+  const category = parts.slice(1).join('/');
+  const show = new Set();
+  if(page === 'home') ['home','trustbar','collections'].forEach(x=>show.add(x));
+  else if(page === 'collections') show.add('collections');
+  else if(page === 'shop') show.add('shop');
+  else if(page === 'category'){ show.add('shop'); }
+  else if(page === 'story'){ show.add('story'); show.add('promise'); }
+  else if(page === 'contact') show.add('contact');
+  else { location.hash = '#/home'; return; }
+  routeSections.forEach(id=>{const el=document.getElementById(id); if(el) el.classList.toggle('route-hidden',!show.has(id));});
+  const heading = document.getElementById('shopPageHeading');
+  if(heading) heading.remove();
+  if(page === 'category'){
+    active = categories.includes(category) ? category : 'All hair';
+    renderFilters(); renderProducts();
+    const h=document.createElement('div'); h.id='shopPageHeading'; h.className='page-heading';
+    h.innerHTML=`<span class="kicker">BTH hair collection</span><h2>${active === 'All hair' ? 'Shop all hair' : active}</h2><p>Explore styles selected for your signature look.</p>`;
+    document.getElementById('shop').prepend(h);
+  } else if(page === 'shop') { active='All hair'; renderFilters(); renderProducts(); }
+  document.getElementById('navlinks').classList.remove('open');
+  window.scrollTo({top:0,behavior:'instant'});
+  document.title = page==='category' ? `${category} | BTH Beauty Hairz` : `${page.charAt(0).toUpperCase()+page.slice(1)} | BTH Beauty Hairz`;
+}
+window.addEventListener('hashchange',renderRoute);
+renderRoute();
+</script>
+
 </body>
 </html>
